@@ -1,3 +1,5 @@
+Open config in terminal: `node git-clone-and-execute.js config`
+
 `{`
     <br>`"GithubRepo" : "READ THE DOCS https://github.com/etahn-git/git-clone-and-execute/wiki", `
     <br>`"StartCommand" : "READ THE DOCS https://github.com/etahn-git/git-clone-and-execute/wiki", `
